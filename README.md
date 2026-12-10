@@ -1,5 +1,7 @@
 # local-llm-self-distillation
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 Notes on fine-tuning a small language model on a laptop to draft replies in my own writing style, and on why I'd only use it if the other person knows they're talking to a bot.
 
 This repository is a write-up, not a runnable project. There is no code, no data, and no model weights here — the training corpus is private personal messages and stays on the machine it came from. What I can share is the method and the engineering judgment around it.
